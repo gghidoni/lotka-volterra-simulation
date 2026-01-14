@@ -1,41 +1,32 @@
-# Lotka-Volterra Simulation
+# Lotka-Volterra Simulation (Rabbits & Wolves)
 
-A lightweight JavaScript implementation of the **Lotka-Volterra equations**, also known as the predator-prey equations. This project visualizes how two species interact over time within a shared ecosystem.
+A simple JavaScript simulation of the **Lotka-Volterra model**, visualising the population dynamics between prey (rabbits) and predators (wolves).
 
 
 
-## 📋 Overview
+## 📋 The Model
 
-The simulation uses a pair of first-order, non-linear, differential equations to describe the dynamics of biological systems in which two species interact:
-1.  **Prey** (e.g., rabbits)
-2.  **Predators** (e.g., foxes)
+The simulation calculates the population of each species at every time step $n$ using the following discrete equations:
 
-The population levels change based on birth rates, death rates, and the frequency of interaction between the two species.
+### Prey (Rabbits)
+$$x_{n+1} = x_n + \alpha x_n - \beta x_n y_n$$
 
-$$\frac{dx}{dt} = \alpha x - \beta xy$$
-$$\frac{dy}{dt} = \delta xy - \gamma y$$
-
-## 🚀 Features
-
-* **Real-time Visualization**: Watch the population curves evolve dynamically.
-* **Vanilla JS**: No heavy frameworks—just pure JavaScript and HTML5 Canvas.
-* **Simple Logic**: Easy-to-read code, perfect for educational purposes.
-
-## 🛠️ Getting Started
-
-1.  **Clone the repository**:
-    ```bash
-    git clone [https://github.com/your-username/lotka-volterra-js.git](https://github.com/your-username/lotka-volterra-js.git)
-    ```
-2.  **Open the project**:
-    Simply open `index.html` in your favorite web browser.
+### Predators (Wolves)
+$$y_{n+1} = y_n + \delta x_n y_n - \gamma y_n$$
 
 ## 🧪 Parameters
-You can tweak the following variables in the code to see different outcomes (stable cycles, extinction, or explosions):
-* `alpha`: Prey growth rate.
-* `beta`: Predation rate.
-* `gamma`: Predator death rate.
-* `delta`: Predator growth rate per prey consumed.
 
-## 📝 License
-This project is open-source and available under the MIT License.
+You can experiment with the dynamics by adjusting these biological variables in the code:
+
+| Parameter | Description | Effect |
+| :--- | :--- | :--- |
+| **$\alpha$** (Alpha) | Natural growth of prey | Rate at which rabbits reproduce in the absence of wolves. |
+| **$\beta$** (Beta) | Predator efficiency | How effectively wolves hunt and reduce the rabbit population. |
+| **$\delta$** (Delta) | Predator growth rate | How much the wolf population increases for every rabbit consumed. |
+| **$\gamma$** (Gamma) | Natural death of predators | Rate at which wolves die due to natural causes. |
+
+## 🚀 How to Run
+
+1. **Clone the repo**:
+   ```bash
+   git clone [https://github.com/your-username/lotka-volterra-js.git](https://github.com/your-username/lotka-volterra-js.git)
