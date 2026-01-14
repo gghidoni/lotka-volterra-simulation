@@ -30,3 +30,16 @@ You can experiment with the dynamics by adjusting these biological variables in 
 1. **Clone the repo**:
    ```bash
    git clone [https://github.com/your-username/lotka-volterra-js.git](https://github.com/your-username/lotka-volterra-js.git)
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the simulation**:
+   ```bash
+   node simulation.js
+   ```  
+
+4. **Open the simulation in your browser**:
+   Open the `index.html` file in your browser.
